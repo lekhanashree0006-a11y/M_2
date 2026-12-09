@@ -1,0 +1,14 @@
+../Core/Src/main.c:115:13:UART_Print_Safe	16	static
+../Core/Src/main.c:144:17:Read_Pot_Raw	16	static
+../Core/Src/main.c:165:6:HeartbeatTask	16	static
+../Core/Src/main.c:182:6:SensorProducerTask	24	static
+../Core/Src/main.c:212:6:TelemetryAlarmTask	184	static
+../Core/Src/main.c:279:6:EmergencyTask	24	static
+../Core/Src/main.c:343:6:App_RTOS_Init	8	static
+../Core/Src/main.c:406:5:main	8	static
+../Core/Src/main.c:456:6:SystemClock_Config	88	static
+../Core/Src/main.c:520:13:MX_ADC1_Init	24	static
+../Core/Src/main.c:571:13:MX_USART2_UART_Init	8	static
+../Core/Src/main.c:594:13:MX_GPIO_Init	48	static
+../Core/Src/main.c:663:6:HAL_GPIO_EXTI_Callback	16	static
+../Core/Src/main.c:680:6:Error_Handler	4	static,ignoring_inline_asm

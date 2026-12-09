@@ -1,0 +1,14 @@
+../Core/Src/main.c:115:13:UART_Print_Safe	4
+../Core/Src/main.c:144:17:Read_Pot_Raw	2
+../Core/Src/main.c:165:6:HeartbeatTask	1
+../Core/Src/main.c:182:6:SensorProducerTask	1
+../Core/Src/main.c:212:6:TelemetryAlarmTask	4
+../Core/Src/main.c:279:6:EmergencyTask	4
+../Core/Src/main.c:343:6:App_RTOS_Init	8
+../Core/Src/main.c:406:5:main	1
+../Core/Src/main.c:456:6:SystemClock_Config	3
+../Core/Src/main.c:520:13:MX_ADC1_Init	3
+../Core/Src/main.c:571:13:MX_USART2_UART_Init	2
+../Core/Src/main.c:594:13:MX_GPIO_Init	1
+../Core/Src/main.c:663:6:HAL_GPIO_EXTI_Callback	3
+../Core/Src/main.c:680:6:Error_Handler	1
